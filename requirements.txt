@@ -11,7 +11,7 @@ Jinja2==3.1.6
 lxml==6.2.1
 requests==2.34.2
 soupsieve==4.1.5
-urllib3==2.8.0
+urllib3==2.8.1
 
 # Scanner
 apscheduler==3.11.3
