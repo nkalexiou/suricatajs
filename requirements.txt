@@ -14,7 +14,7 @@ soupsieve==4.1.6
 urllib3==2.8.1
 
 # Scanner
-apscheduler==3.11.3
+apscheduler==3.11.4
 pyyaml==6.0.5
 playwright==1.66.1
 
